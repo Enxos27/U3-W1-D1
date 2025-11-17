@@ -2,6 +2,8 @@ import { useState } from 'react'
 import reactLogo from './assets/react.svg'
 import viteLogo from '/vite.svg'
 import './App.css'
+import ButtonComponent from './ButtonComponent'
+import ImageComponent from './ImageComponent'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -9,6 +11,8 @@ function App() {
   return (
     <>
       <div>
+        <ImageComponent src="https://placebear.com/200/300"></ImageComponent>
+        <br></br>
         <a href="https://vite.dev" target="_blank">
           <img src={viteLogo} className="logo" alt="Vite logo" />
         </a>
@@ -17,6 +21,7 @@ function App() {
         </a>
       </div>
       <h1>Vite + React</h1>
+       <ButtonComponent text="ciao sono un nuovo pulsante"></ButtonComponent>
       <div className="card">
         <button onClick={() => setCount((count) => count + 1)}>
           count is {count}
